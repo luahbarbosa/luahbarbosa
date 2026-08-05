@@ -6,9 +6,7 @@
 
 ## 🖥️ Desenvolvedora Full Stack
 
-Sou Luana Bezerra Barbosa, 20 anos, estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia, programação e desenvolvimento de software.
-Atualmente, dedica-se aos estudos na área de TI, desenvolvendo projetos acadêmicos em Java, Banco de Dados e Engenharia de Requisitos, além de aprofundar seus conhecimentos em Arquitetura de Computadores e desenvolvimento web.
-Determinada e focada no crescimento profissional, busca constantemente aprender novas tecnologias, aprimorar suas habilidades técnicas e construir uma carreira sólida na área de desenvolvimento de sistemas.
+Sou Luana Bezerra Barbosa, 21 anos, estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia, programação e desenvolvimento de software. Atualmente me dedico aos estudos na área de TI, desenvolvendo projetos acadêmicos em Java, Banco de Dados e Engenharia de Requisitos, além de aprofundar meus conhecimentos em Arquitetura de Computadores e desenvolvimento web. Determinada e focada no crescimento profissional, busco constantemente aprender novas tecnologias, aprimorar minhas habilidades técnicas e construir uma carreira sólida na área de desenvolvimento de sistemas.
 
 ---
 
