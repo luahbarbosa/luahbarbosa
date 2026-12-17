@@ -1,7 +1,7 @@
 # 👩🏻‍💻 Luana 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=BA75FF&size=24&center=true&vCenter=true&width=600&lines=ADS+Student;Frontend+Developer+in+Progress" />
+  <img alt="Estudante de ADS, Full Stack e Dados em formação" src="https://readme-typing-svg.demolab.com?color=BA75FF&size=24&center=true&vCenter=true&width=600&lines=Estudante+de+ADS;Full+Stack+e+Dados+em+forma%C3%A7%C3%A3o" />
 </p>
 
 ## 🖥️ Desenvolvedora Full Stack
