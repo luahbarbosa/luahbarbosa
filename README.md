@@ -50,19 +50,17 @@ Sou Luana Bezerra Barbosa, 21 anos, estudante de Análise e Desenvolvimento de S
   <img alt="Figma" title="Figma" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" style="padding-right: 5px;" />
 </p>
 
-<p align="center">
-  <img alt="ETL" src="https://img.shields.io/badge/ETL-0A66C2?style=for-the-badge" />
-  <img alt="Engenharia de Dados" src="https://img.shields.io/badge/Engenharia_de_Dados-0A66C2?style=for-the-badge" />
-  <img alt="Modelagem de Dados" src="https://img.shields.io/badge/Modelagem_de_Dados-0A66C2?style=for-the-badge" />
-  <img alt="Bancos de Dados Relacionais" src="https://img.shields.io/badge/Bancos_de_Dados_Relacionais-0A66C2?style=for-the-badge" />
-  <img alt="IA Generativa" src="https://img.shields.io/badge/IA_Generativa-6E40C9?style=for-the-badge" />
-  <img alt="APIs REST" src="https://img.shields.io/badge/APIs_REST-6E40C9?style=for-the-badge" />
-</p>
 ---
 
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luahbarbosa&theme=midnight_purple" />
+  <img alt="Estatísticas gerais" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luahbarbosa&theme=midnight_purple" />
+  <img alt="Linguagens por repositório" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luahbarbosa&theme=midnight_purple" />
+  <img alt="Linguagens por commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=luahbarbosa&theme=midnight_purple" />
+</p>
+
+<p align="center">
+  <img alt="Resumo do perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luahbarbosa&theme=midnight_purple" />
 </p>
 
